@@ -16,7 +16,7 @@ const routes = [
 ]
 
 const router = createRouter({
-  history: createWebHistory(),
+  history: createWebHistory('/g9/'), // 👈 substitua o X pelo número do seu grupo!
   routes
 })
 
